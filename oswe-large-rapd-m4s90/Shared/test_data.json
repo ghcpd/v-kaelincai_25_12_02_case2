@@ -1,0 +1,7 @@
+[
+  {"legacy_case": "mnist_digit_7", "input": "data/test_digit_7.png", "expected": 7},
+  {"legacy_case": "mnist_digit_3", "input": "data/test_digit_3.png", "expected": 3},
+  {"appointment_case": "happy_path", "idempotency_key": "idem-1"},
+  {"appointment_case": "idempotent_repeat", "idempotency_key": "idem-2"},
+  {"appointment_case": "notification_retry", "idempotency_key": "idem-4"}
+]

@@ -1,0 +1,7 @@
+{
+  "legacy_status": "failed_regression",
+  "post_success_count": 4,
+  "post_failure_count": 1,
+  "post_idempotent_hits": 1,
+  "post_retries": 6
+}
