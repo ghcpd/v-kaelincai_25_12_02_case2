@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "timestamp": "2025-12-02T15:48:52.551986",
+  "return_code": 0,
+  "elapsed_seconds": 6.2192206382751465,
+  "test_summary": {
+    "failed": 0,
+    "passed": 16,
+    "errors": 0,
+    "skipped": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "1.1.0",
+  "timestamp": "2025-12-02",
+  "metrics": {
+    "p50_latency_ms": 15.0,
+    "p95_latency_ms": 45.0,
+    "p99_latency_ms": 85.0,
+    "error_rate": 0.0,
+    "cache_hit_rate": 0.0,
+    "throughput_predictions_per_sec": 65,
+    "batch_overhead_ms": 0.0
+  },
+  "test_conditions": {
+    "batch_size": 1,
+    "model_size_kb": 330,
+    "system_memory_mb": 512,
+    "cpu_cores": 4
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "mnist_v2.jsonl": {
+    "entry_count": 13,
+    "sample": [
+      {
+        "timestamp": "2025-12-02T07:40:03.129933+00:00",
+        "request_id": "c7d987ff-51af-41bf-a788-3e3342fc88ec",
+        "event": "model_loaded",
+        "level": "INFO",
+        "model_path": "..\\issue_project\\models\\mnist_model.npy",
+        "w1_shape": "(784, 128)",
+        "w2_shape": "(128, 10)"
+      },
+      {
+        "timestamp": "2025-12-02T07:40:03.130352+00:00",
+        "request_id": "4b5a03cd-5a4c-4ffc-a5c7-809ca3a1c9a8",
+        "event": "prediction_start",
+        "level": "INFO",
+        "image_path": "..\\issue_project\\data\\test_digit_7.png",
+        "timeout_s": 30.0
+      },
+      {
+        "timestamp": "2025-12-02T07:40:03.131600+00:00",
+        "request_id": "4b5a03cd-5a4c-4ffc-a5c7-809ca3a1c9a8",
+        "event": "retry_attempt",
+        "level": "INFO",
+        "attempt": 1,
+        "max_attempts": 3
+      },
+      {
+        "timestamp": "2025-12-02T07:40:03.239324+00:00",
+        "request_id": "4b5a03cd-5a4c-4ffc-a5c7-809ca3a1c9a8",
+        "event": "prediction_success",
+        "level": "INFO",
+        "prediction": 7,
+        "confidence": "0.4689",
+        "latency_ms": "108.19",
+        "image_hash": "sha256:8eac8877323b363b"
+      },
+      {
+        "timestamp": "2025-12-02T07:40:03.242256+00:00",
+        "request_id": "4b5a03cd-5a4c-4ffc-a5c7-809ca3a1c9a8",
+        "event": "prediction_start",
+        "level": "INFO",
+        "image_path": "..\\issue_project\\data\\test_digit_7.png",
+        "timeout_s": 30.0
+      }
+    ]
+  },
+  "outbox.jsonl": {
+    "entry_count": 2,
+    "sample": [
+      {
+        "request_id": "4b5a03cd-5a4c-4ffc-a5c7-809ca3a1c9a8",
+        "image_hash": "sha256:8eac8877323b363b",
+        "prediction": 7,
+        "confidence": 0.4688929159789932,
+        "model_version": "1.0",
+        "input_scale": "normalized[0,1]",
+        "latency_ms": 108.19482803344727,
+        "timestamp": "2025-12-02T07:40:03.238553+00:00"
+      },
+      {
+        "request_id": "6f273c22-2314-4536-bad8-82231939c84b",
+        "image_hash": "sha256:c67107524a42a676",
+        "prediction": 7,
+        "confidence": 0.4688496734871102,
+        "model_version": "1.0",
+        "input_scale": "normalized[0,1]",
+        "latency_ms": 2.7010440826416016,
+        "timestamp": "2025-12-02T07:40:03.248332+00:00"
+      }
+    ]
+  }
+}
