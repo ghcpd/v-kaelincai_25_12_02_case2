@@ -1,0 +1,79 @@
+{
+  "appointments": [
+    {
+      "id": "healthy_path",
+      "description": "Happy path appointment creation",
+      "scenario": "healthy",
+      "request": {
+        "tenant_id": "t-1",
+        "client_token": "tok-healthy",
+        "customer": {"id": "c-1", "name": "Alice", "email": "alice@example.com"},
+        "provider_id": "p-1",
+        "slot": {"start_at": "2025-12-02T10:00:00Z", "end_at": "2025-12-02T10:30:00Z", "timezone": "UTC"},
+        "metadata": {"source": "web"}
+      },
+      "mocks": {"availability_failures": 0, "calendar_failures": 0, "notification_failures": 0},
+      "expected_state": "CONFIRMED"
+    },
+    {
+      "id": "idempotency",
+      "description": "Idempotent create using same client_token returns cached response",
+      "scenario": "idempotency",
+      "request": {
+        "tenant_id": "t-1",
+        "client_token": "tok-idem",
+        "customer": {"id": "c-2", "name": "Bob", "email": "bob@example.com"},
+        "provider_id": "p-1",
+        "slot": {"start_at": "2025-12-02T11:00:00Z", "end_at": "2025-12-02T11:30:00Z", "timezone": "UTC"},
+        "metadata": {"source": "web"}
+      },
+      "mocks": {"availability_failures": 0, "calendar_failures": 0, "notification_failures": 0},
+      "expected_state": "CONFIRMED"
+    },
+    {
+      "id": "retry_backoff",
+      "description": "Availability fails once then succeeds, triggering retry",
+      "scenario": "retry",
+      "request": {
+        "tenant_id": "t-1",
+        "client_token": "tok-retry",
+        "customer": {"id": "c-3", "name": "Carol", "email": "carol@example.com"},
+        "provider_id": "p-2",
+        "slot": {"start_at": "2025-12-02T12:00:00Z", "end_at": "2025-12-02T12:30:00Z", "timezone": "UTC"},
+        "metadata": {"source": "mobile"}
+      },
+      "mocks": {"availability_failures": 1, "calendar_failures": 0, "notification_failures": 0},
+      "expected_state": "CONFIRMED"
+    },
+    {
+      "id": "circuit_breaker_timeout",
+      "description": "Calendar times out repeatedly, breaker opens and subsequent calls fail fast",
+      "scenario": "circuit_breaker",
+      "request": {
+        "tenant_id": "t-2",
+        "client_token": "tok-cb",
+        "customer": {"id": "c-4", "name": "Dave", "email": "dave@example.com"},
+        "provider_id": "p-3",
+        "slot": {"start_at": "2025-12-02T13:00:00Z", "end_at": "2025-12-02T13:30:00Z", "timezone": "UTC"},
+        "metadata": {"source": "api"}
+      },
+      "mocks": {"availability_failures": 0, "calendar_failures": 5, "notification_failures": 0, "calendar_delay": 2.0},
+      "expected_state": "FAILED"
+    },
+    {
+      "id": "saga_compensation",
+      "description": "Calendar failure triggers compensation (release slot) and outbox failure event",
+      "scenario": "compensation",
+      "request": {
+        "tenant_id": "t-3",
+        "client_token": "tok-saga",
+        "customer": {"id": "c-5", "name": "Eve", "email": "eve@example.com"},
+        "provider_id": "p-4",
+        "slot": {"start_at": "2025-12-02T14:00:00Z", "end_at": "2025-12-02T14:30:00Z", "timezone": "UTC"},
+        "metadata": {"source": "api"}
+      },
+      "mocks": {"availability_failures": 0, "calendar_failures": 3, "notification_failures": 0},
+      "expected_state": "FAILED"
+    }
+  ]
+}

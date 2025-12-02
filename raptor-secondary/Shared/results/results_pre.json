@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "nodeid": "tests/test_regression.py::TestDigitPredictionRegression::test_predict_digit_7_basic",
+      "outcome": "passed",
+      "duration": 0.02455299999564886
+    },
+    {
+      "nodeid": "tests/test_regression.py::TestDigitPredictionRegression::test_predict_digit_7_with_confidence",
+      "outcome": "failed",
+      "duration": 0.002050300012342632
+    },
+    {
+      "nodeid": "tests/test_regression.py::TestDigitPredictionRegression::test_preprocessing_output_range",
+      "outcome": "failed",
+      "duration": 0.0014660999877378345
+    },
+    {
+      "nodeid": "tests/test_regression.py::TestDigitPredictionRegression::test_batch_prediction_consistency",
+      "outcome": "passed",
+      "duration": 0.0054682999616488814
+    },
+    {
+      "nodeid": "tests/test_regression.py::TestDigitPredictionRegression::test_predict_digit_3_basic",
+      "outcome": "failed",
+      "duration": 0.009760899934917688
+    },
+    {
+      "nodeid": "tests/test_regression.py::TestModelIntegrity::test_model_loads_successfully",
+      "outcome": "passed",
+      "duration": 0.0006646000547334552
+    },
+    {
+      "nodeid": "tests/test_regression.py::TestModelIntegrity::test_version_is_v1_1",
+      "outcome": "passed",
+      "duration": 9.61000332608819e-05
+    }
+  ],
+  "aggregated": {
+    "total": 7,
+    "passed": 4,
+    "failed": 3,
+    "exit_code": 1,
+    "success_rate": 0.5714285714285714,
+    "latency_ms_p50": 2.050300012342632,
+    "latency_ms_p95": 20.1153699774295,
+    "timestamp": "2025-12-02T06:37:22.639353"
+  }
+}

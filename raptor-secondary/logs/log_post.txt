@@ -1,0 +1,76 @@
+{"event_type": "AppointmentConfirmed", "aggregate_id": "57ad4605-dec0-4d19-8b22-b322c4338a75", "timestamp": "2025-12-02T06:43:26.936774Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-healthy", "timestamp": "2025-12-02T06:43:26.937128Z", "level": "info", "event": "idempotency_store"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "9861e0de-5425-42bf-a746-d9d4b783c6f0", "timestamp": "2025-12-02T06:43:26.937437Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-idem", "timestamp": "2025-12-02T06:43:26.937636Z", "level": "info", "event": "idempotency_store"}
+{"breaker_state": "closed", "failure_count": 1, "err": "availability unavailable", "timestamp": "2025-12-02T06:43:26.937900Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 1, "err": "availability unavailable", "timestamp": "2025-12-02T06:43:26.938732Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "d5df9951-a5a3-409c-815f-884bdee92f13", "timestamp": "2025-12-02T06:43:27.144389Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-retry", "timestamp": "2025-12-02T06:43:27.144810Z", "level": "info", "event": "idempotency_store"}
+{"attempt": 1, "err": "", "timestamp": "2025-12-02T06:43:27.459945Z", "level": "info", "event": "retry_attempt"}
+{"attempt": 2, "err": "", "timestamp": "2025-12-02T06:43:27.893509Z", "level": "info", "event": "retry_attempt"}
+{"attempt": 3, "err": "", "timestamp": "2025-12-02T06:43:28.444092Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentFailed", "aggregate_id": "bce4001a-114f-4438-9165-f72ef2a27ca8", "timestamp": "2025-12-02T06:43:28.444567Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-2:tok-cb", "timestamp": "2025-12-02T06:43:28.444814Z", "level": "info", "event": "idempotency_store"}
+{"breaker_state": "closed", "failure_count": 1, "err": "calendar failure", "timestamp": "2025-12-02T06:43:28.445144Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 1, "err": "calendar failure", "timestamp": "2025-12-02T06:43:28.445382Z", "level": "info", "event": "retry_attempt"}
+{"breaker_state": "closed", "failure_count": 2, "err": "calendar failure", "timestamp": "2025-12-02T06:43:28.560796Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 2, "err": "calendar failure", "timestamp": "2025-12-02T06:43:28.561125Z", "level": "info", "event": "retry_attempt"}
+{"breaker_state": "open", "timestamp": "2025-12-02T06:43:28.843790Z", "level": "info", "event": "circuit_open"}
+{"attempt": 3, "err": "Circuit is open", "timestamp": "2025-12-02T06:43:28.844500Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "32cd850b-ac37-4ab3-b4fc-50915c7d821c", "timestamp": "2025-12-02T06:44:02.815289Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-healthy", "timestamp": "2025-12-02T06:44:02.815626Z", "level": "info", "event": "idempotency_store"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "c1736684-079d-4ac7-883b-ee1461d22806", "timestamp": "2025-12-02T06:44:02.815904Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-idem", "timestamp": "2025-12-02T06:44:02.816029Z", "level": "info", "event": "idempotency_store"}
+{"breaker_state": "closed", "failure_count": 1, "err": "availability unavailable", "timestamp": "2025-12-02T06:44:02.816182Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 1, "err": "availability unavailable", "timestamp": "2025-12-02T06:44:02.816307Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "e307cd6d-770e-49f8-a9de-ff0e2ccf9d35", "timestamp": "2025-12-02T06:44:02.995414Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-retry", "timestamp": "2025-12-02T06:44:02.995957Z", "level": "info", "event": "idempotency_store"}
+{"attempt": 1, "err": "", "timestamp": "2025-12-02T06:44:03.300280Z", "level": "info", "event": "retry_attempt"}
+{"attempt": 2, "err": "", "timestamp": "2025-12-02T06:44:03.743519Z", "level": "info", "event": "retry_attempt"}
+{"attempt": 3, "err": "", "timestamp": "2025-12-02T06:44:04.360323Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentFailed", "aggregate_id": "88522218-d462-445c-9528-9593fb2e89ef", "timestamp": "2025-12-02T06:44:04.363286Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-2:tok-cb", "timestamp": "2025-12-02T06:44:04.363532Z", "level": "info", "event": "idempotency_store"}
+{"breaker_state": "closed", "failure_count": 1, "err": "calendar failure", "timestamp": "2025-12-02T06:44:04.363854Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 1, "err": "calendar failure", "timestamp": "2025-12-02T06:44:04.364043Z", "level": "info", "event": "retry_attempt"}
+{"breaker_state": "closed", "failure_count": 2, "err": "calendar failure", "timestamp": "2025-12-02T06:44:04.510228Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 2, "err": "calendar failure", "timestamp": "2025-12-02T06:44:04.511089Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentFailed", "aggregate_id": "2c7b9a0f-d639-4eab-80d3-ccdec81bf7a9", "timestamp": "2025-12-02T06:44:04.511631Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-3:tok-saga", "timestamp": "2025-12-02T06:44:04.512059Z", "level": "info", "event": "idempotency_store"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "907a103e-cd96-4c5f-8ece-02283706ec6d", "timestamp": "2025-12-02T06:51:28.862528Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-healthy", "timestamp": "2025-12-02T06:51:28.862839Z", "level": "info", "event": "idempotency_store"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "74546262-0682-4eb0-b15a-36ad7d2b86a8", "timestamp": "2025-12-02T06:51:28.863116Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-idem", "timestamp": "2025-12-02T06:51:28.863226Z", "level": "info", "event": "idempotency_store"}
+{"breaker_state": "closed", "failure_count": 1, "err": "availability unavailable", "timestamp": "2025-12-02T06:51:28.863441Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 1, "err": "availability unavailable", "timestamp": "2025-12-02T06:51:28.863592Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "cc4ebb92-18bb-49c3-a721-960078755ad4", "timestamp": "2025-12-02T06:51:28.978303Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-retry", "timestamp": "2025-12-02T06:51:28.978765Z", "level": "info", "event": "idempotency_store"}
+{"attempt": 1, "err": "", "timestamp": "2025-12-02T06:51:29.295596Z", "level": "info", "event": "retry_attempt"}
+{"attempt": 2, "err": "", "timestamp": "2025-12-02T06:51:29.745539Z", "level": "info", "event": "retry_attempt"}
+{"attempt": 3, "err": "", "timestamp": "2025-12-02T06:51:30.328913Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentFailed", "aggregate_id": "6478104d-072c-4208-b7ed-16f7b68a4bc9", "timestamp": "2025-12-02T06:51:30.329610Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-2:tok-cb", "timestamp": "2025-12-02T06:51:30.329858Z", "level": "info", "event": "idempotency_store"}
+{"breaker_state": "closed", "failure_count": 1, "err": "calendar failure", "timestamp": "2025-12-02T06:51:30.330222Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 1, "err": "calendar failure", "timestamp": "2025-12-02T06:51:30.330486Z", "level": "info", "event": "retry_attempt"}
+{"breaker_state": "closed", "failure_count": 2, "err": "calendar failure", "timestamp": "2025-12-02T06:51:30.478872Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 2, "err": "calendar failure", "timestamp": "2025-12-02T06:51:30.479785Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentFailed", "aggregate_id": "42df2eb0-a5b6-4cfc-a8a5-7ec73af31307", "timestamp": "2025-12-02T06:51:30.480423Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-3:tok-saga", "timestamp": "2025-12-02T06:51:30.480847Z", "level": "info", "event": "idempotency_store"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "c18980f1-b6c3-4c16-a670-7cdac37de9da", "timestamp": "2025-12-02T06:55:28.413794Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-healthy", "timestamp": "2025-12-02T06:55:28.414137Z", "level": "info", "event": "idempotency_store"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "8287960b-f740-4a46-9767-6115787d4085", "timestamp": "2025-12-02T06:55:28.414532Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-idem", "timestamp": "2025-12-02T06:55:28.414982Z", "level": "info", "event": "idempotency_store"}
+{"breaker_state": "closed", "failure_count": 1, "err": "availability unavailable", "timestamp": "2025-12-02T06:55:28.415401Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 1, "err": "availability unavailable", "timestamp": "2025-12-02T06:55:28.415616Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentConfirmed", "aggregate_id": "7b2513d5-bff4-44e5-b82e-38aec4412cfa", "timestamp": "2025-12-02T06:55:28.595637Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-1:tok-retry", "timestamp": "2025-12-02T06:55:28.596064Z", "level": "info", "event": "idempotency_store"}
+{"attempt": 1, "err": "", "timestamp": "2025-12-02T06:55:28.911885Z", "level": "info", "event": "retry_attempt"}
+{"attempt": 2, "err": "", "timestamp": "2025-12-02T06:55:29.393244Z", "level": "info", "event": "retry_attempt"}
+{"attempt": 3, "err": "", "timestamp": "2025-12-02T06:55:29.942922Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentFailed", "aggregate_id": "59eec11c-7066-4374-8d09-8bcd87bc24d1", "timestamp": "2025-12-02T06:55:29.943401Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-2:tok-cb", "timestamp": "2025-12-02T06:55:29.943639Z", "level": "info", "event": "idempotency_store"}
+{"breaker_state": "closed", "failure_count": 1, "err": "calendar failure", "timestamp": "2025-12-02T06:55:29.943938Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 1, "err": "calendar failure", "timestamp": "2025-12-02T06:55:29.944115Z", "level": "info", "event": "retry_attempt"}
+{"breaker_state": "closed", "failure_count": 2, "err": "calendar failure", "timestamp": "2025-12-02T06:55:30.101539Z", "level": "info", "event": "dependency_failure"}
+{"attempt": 2, "err": "calendar failure", "timestamp": "2025-12-02T06:55:30.102119Z", "level": "info", "event": "retry_attempt"}
+{"event_type": "AppointmentFailed", "aggregate_id": "a5a40f6c-b202-48c3-8da0-10f230a8f140", "timestamp": "2025-12-02T06:55:30.102499Z", "level": "info", "event": "outbox_event_added"}
+{"key": "t-3:tok-saga", "timestamp": "2025-12-02T06:55:30.102907Z", "level": "info", "event": "idempotency_store"}
