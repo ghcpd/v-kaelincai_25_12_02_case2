@@ -1,0 +1,209 @@
+{
+  "results": [
+    {
+      "scenario_id": "healthy_path",
+      "expected_state": "CONFIRMED",
+      "status": "passed",
+      "response": {
+        "appointment_id": "c18980f1-b6c3-4c16-a670-7cdac37de9da",
+        "state": "CONFIRMED",
+        "notification_sent": true,
+        "idempotent": false
+      },
+      "metrics": {
+        "idempotency_hits": 0,
+        "retries": 0,
+        "circuit_open": 0,
+        "saga_compensation": 0
+      },
+      "availability_calls": 1,
+      "calendar_calls": 1,
+      "notification_calls": 1,
+      "released": [],
+      "events": [
+        {
+          "event_id": "f27c58a2-41de-43ac-b8f4-a019069d0c21",
+          "aggregate_type": "appointment",
+          "aggregate_id": "c18980f1-b6c3-4c16-a670-7cdac37de9da",
+          "event_type": "AppointmentConfirmed",
+          "payload": {
+            "calendar_event_id": "evt_92acb40f-debb-4bc5-95a0-93401554a54a"
+          },
+          "headers": {
+            "request_id": "run-healthy_path"
+          },
+          "created_at": "2025-12-02T06:55:28.413744",
+          "published_at": null,
+          "retry_count": 0
+        }
+      ],
+      "duration_ms": 0.7536411285400391
+    },
+    {
+      "scenario_id": "idempotency",
+      "expected_state": "CONFIRMED",
+      "status": "passed",
+      "response": {
+        "appointment_id": "8287960b-f740-4a46-9767-6115787d4085",
+        "state": "CONFIRMED",
+        "notification_sent": true,
+        "idempotent": false
+      },
+      "metrics": {
+        "idempotency_hits": 0,
+        "retries": 0,
+        "circuit_open": 0,
+        "saga_compensation": 0
+      },
+      "availability_calls": 1,
+      "calendar_calls": 1,
+      "notification_calls": 1,
+      "released": [],
+      "events": [
+        {
+          "event_id": "8c8c1ca0-d855-4f35-8491-0a10f6fd43da",
+          "aggregate_type": "appointment",
+          "aggregate_id": "8287960b-f740-4a46-9767-6115787d4085",
+          "event_type": "AppointmentConfirmed",
+          "payload": {
+            "calendar_event_id": "evt_8db16319-5712-4d67-a713-b195d213fa0a"
+          },
+          "headers": {
+            "request_id": "run-idempotency"
+          },
+          "created_at": "2025-12-02T06:55:28.414518",
+          "published_at": null,
+          "retry_count": 0
+        }
+      ],
+      "duration_ms": 0.9405612945556641
+    },
+    {
+      "scenario_id": "retry_backoff",
+      "expected_state": "CONFIRMED",
+      "status": "passed",
+      "response": {
+        "appointment_id": "7b2513d5-bff4-44e5-b82e-38aec4412cfa",
+        "state": "CONFIRMED",
+        "notification_sent": true,
+        "idempotent": false
+      },
+      "metrics": {
+        "idempotency_hits": 0,
+        "retries": 0,
+        "circuit_open": 0,
+        "saga_compensation": 0
+      },
+      "availability_calls": 2,
+      "calendar_calls": 1,
+      "notification_calls": 1,
+      "released": [],
+      "events": [
+        {
+          "event_id": "ea6b744c-fca1-47c8-901d-d9c9d49c3a6a",
+          "aggregate_type": "appointment",
+          "aggregate_id": "7b2513d5-bff4-44e5-b82e-38aec4412cfa",
+          "event_type": "AppointmentConfirmed",
+          "payload": {
+            "calendar_event_id": "evt_835f2c7e-6148-4952-a80e-84b58eef89b5"
+          },
+          "headers": {
+            "request_id": "run-retry_backoff"
+          },
+          "created_at": "2025-12-02T06:55:28.595605",
+          "published_at": null,
+          "retry_count": 0
+        }
+      ],
+      "duration_ms": 181.03528022766113
+    },
+    {
+      "scenario_id": "circuit_breaker_timeout",
+      "expected_state": "FAILED",
+      "status": "passed",
+      "response": {
+        "appointment_id": "59eec11c-7066-4374-8d09-8bcd87bc24d1",
+        "state": "FAILED",
+        "error_code": "CALENDAR_FAILURE"
+      },
+      "metrics": {
+        "idempotency_hits": 0,
+        "retries": 0,
+        "circuit_open": 0,
+        "saga_compensation": 1
+      },
+      "availability_calls": 1,
+      "calendar_calls": 3,
+      "notification_calls": 0,
+      "released": [
+        "resv_f0de9604-0893-4299-beae-e0f6a7345fee"
+      ],
+      "events": [
+        {
+          "event_id": "248e2ac2-441b-4bbc-8e30-8c5b1ac22041",
+          "aggregate_type": "appointment",
+          "aggregate_id": "59eec11c-7066-4374-8d09-8bcd87bc24d1",
+          "event_type": "AppointmentFailed",
+          "payload": {
+            "error_code": "CALENDAR_FAILURE"
+          },
+          "headers": {
+            "request_id": "run-circuit_breaker_timeout"
+          },
+          "created_at": "2025-12-02T06:55:29.943384",
+          "published_at": null,
+          "retry_count": 0
+        }
+      ],
+      "duration_ms": 1347.3546504974365
+    },
+    {
+      "scenario_id": "saga_compensation",
+      "expected_state": "FAILED",
+      "status": "passed",
+      "response": {
+        "appointment_id": "a5a40f6c-b202-48c3-8da0-10f230a8f140",
+        "state": "FAILED",
+        "error_code": "CALENDAR_FAILURE"
+      },
+      "metrics": {
+        "idempotency_hits": 0,
+        "retries": 0,
+        "circuit_open": 0,
+        "saga_compensation": 1
+      },
+      "availability_calls": 1,
+      "calendar_calls": 2,
+      "notification_calls": 0,
+      "released": [
+        "resv_08187b5a-4d3f-46dc-a31a-4405e0db03af"
+      ],
+      "events": [
+        {
+          "event_id": "88891a42-40de-4e6a-873c-a6f8a8fc8c28",
+          "aggregate_type": "appointment",
+          "aggregate_id": "a5a40f6c-b202-48c3-8da0-10f230a8f140",
+          "event_type": "AppointmentFailed",
+          "payload": {
+            "error_code": "CALENDAR_FAILURE"
+          },
+          "headers": {
+            "request_id": "run-saga_compensation"
+          },
+          "created_at": "2025-12-02T06:55:30.102479",
+          "published_at": null,
+          "retry_count": 0
+        }
+      ],
+      "duration_ms": 159.28101539611816
+    }
+  ],
+  "aggregated": {
+    "total": 5,
+    "passed": 5,
+    "success_rate": 1.0,
+    "timestamp": "2025-12-02T06:55:30.104493",
+    "latency_ms_p50": 159.28101539611816,
+    "latency_ms_p95": 1114.0907764434812
+  }
+}
