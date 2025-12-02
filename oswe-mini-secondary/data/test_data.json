@@ -1,0 +1,7 @@
+[
+  {"idempotency_key": "key-1", "when": "2025-12-10T10:00:00Z", "user": {"id": "user-1", "email": "user1@example.com"}},
+  {"idempotency_key": "key-2", "when": "2025-12-10T11:00:00Z", "user": {"id": "user-2", "email": "user2@example.com"}},
+  {"idempotency_key": "key-3", "when": "2025-12-10T12:00:00Z", "user": {"id": "user-3", "email": "user3@example.com"}},
+  {"idempotency_key": "key-4", "when": "2025-12-10T14:00:00Z", "user": {"id": "user-4", "email": "user4@example.com"}},
+  {"idempotency_key": "key-5", "when": "2025-12-10T15:00:00Z", "user": {"id": "user-5", "email": "user5@example.com"}}
+]

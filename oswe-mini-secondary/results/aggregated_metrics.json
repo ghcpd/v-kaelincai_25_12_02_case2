@@ -1,0 +1,7 @@
+{
+  "total_scenarios": 5,
+  "success_rate": 0.6,
+  "avg_retries": 3.0,
+  "p50_time_ms": 0.03790855407714844,
+  "p95_time_ms": 0.03790855407714844
+}
