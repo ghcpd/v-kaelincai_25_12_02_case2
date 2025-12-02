@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "scenario": "healthy",
+      "success": true,
+      "appointment_id": "a8b472b6-fab6-4515-ab3a-723a513acd60",
+      "time_ms": 0.03790855407714844,
+      "outbox_remaining": 0,
+      "remote_count": 1
+    },
+    {
+      "scenario": "idempotency",
+      "same_id": true,
+      "remote_count": 1
+    },
+    {
+      "scenario": "retry",
+      "success": true,
+      "attempts": 3
+    },
+    {
+      "scenario": "circuit_breaker",
+      "opened": true
+    },
+    {
+      "scenario": "reconcile",
+      "missing_remote": [
+        "e4160ddb-8b53-4e99-a7e0-01141e959014"
+      ],
+      "extra_remote": [
+        "evt-orphan"
+      ]
+    }
+  ]
+}

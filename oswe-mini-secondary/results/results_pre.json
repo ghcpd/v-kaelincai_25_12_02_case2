@@ -1,0 +1,9 @@
+{
+  "results": [
+    {"scenario": "healthy", "success": false, "time_ms": 18.2, "remote_count": 0},
+    {"scenario": "idempotency", "same_id": false, "remote_count": 2},
+    {"scenario": "retry", "success": false, "attempts": 1},
+    {"scenario": "circuit_breaker", "opened": false},
+    {"scenario": "reconcile", "missing_remote": [], "extra_remote": ["evt-pre-old"]}
+  ]
+}
