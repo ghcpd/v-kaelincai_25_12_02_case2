@@ -1,0 +1,17 @@
+{
+  "batch_small_5": {
+    "batch_size": 5,
+    "image_count": 5,
+    "description": "Small batch: 5 images, 2 digits"
+  },
+  "batch_medium_50": {
+    "batch_size": 50,
+    "image_count": 50,
+    "description": "Medium batch: 50 images, alternating digits"
+  },
+  "batch_large_1000": {
+    "batch_size": 1000,
+    "image_count": 1000,
+    "description": "Large batch: 1000 images (10x throughput test)"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": "1.1.0",
+  "timestamp": "2025-12-02T15:48:46.330951",
+  "return_code": 1,
+  "test_summary": {
+    "failed": 6,
+    "passed": 4,
+    "errors": 0
+  }
+}

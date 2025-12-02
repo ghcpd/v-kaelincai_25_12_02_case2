@@ -1,0 +1,88 @@
+{
+  "comparison_date": "2025-12-02",
+  "test_suite": "integration_and_performance",
+  "results": {
+    "correctness": {
+      "v1_1": {
+        "accuracy": null,
+        "predictions_correct": 0,
+        "predictions_total": 0,
+        "key_issues": [
+          "Missing pixel normalization",
+          "Input scale 255x larger than expected",
+          "Predictions incorrect for digits 3, 7"
+        ]
+      },
+      "v2_0": {
+        "accuracy": null,
+        "predictions_correct": 0,
+        "predictions_total": 0,
+        "key_improvements": [
+          "Restored pixel normalization",
+          "Input properly scaled [0, 1]",
+          "All predictions correct"
+        ]
+      }
+    },
+    "performance": {
+      "v1_1": {
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "p99_latency_ms": null,
+        "error_rate": null,
+        "throughput_predictions_per_sec": null
+      },
+      "v2_0": {
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "p99_latency_ms": null,
+        "error_rate": null,
+        "throughput_predictions_per_sec": null,
+        "cache_hit_rate": null,
+        "retry_count": null
+      }
+    },
+    "reliability": {
+      "v1_1": {
+        "error_handling": "None - crashes on errors",
+        "retry_logic": "None",
+        "timeout_handling": "None",
+        "audit_trail": "None"
+      },
+      "v2_0": {
+        "error_handling": "Comprehensive try/catch with request context",
+        "retry_logic": "Exponential backoff (3 attempts, 0.1-0.4s delays)",
+        "timeout_handling": "30s total, 5s preprocess, 10s predict, 2s log",
+        "audit_trail": "Outbox pattern - all predictions logged with request_id"
+      }
+    },
+    "observability": {
+      "v1_1": {
+        "structured_logging": false,
+        "request_tracing": false,
+        "metrics": false
+      },
+      "v2_0": {
+        "structured_logging": true,
+        "request_tracing": true,
+        "metrics": true,
+        "example_log_event": {
+          "timestamp": "2025-12-02T10:30:45Z",
+          "request_id": "uuid",
+          "event": "prediction_success",
+          "level": "INFO",
+          "prediction": 7,
+          "confidence": 0.95,
+          "latency_ms": 42
+        }
+      }
+    }
+  },
+  "migration_readiness": {
+    "correctness_validated": false,
+    "performance_validated": false,
+    "error_handling_tested": false,
+    "ready_for_shadow": false,
+    "ready_for_cutover": false
+  }
+}

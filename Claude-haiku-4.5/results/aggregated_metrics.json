@@ -1,0 +1,42 @@
+{
+  "report_timestamp": "2025-12-02T15:48:52.576666",
+  "comparison": {
+    "v1_1": {
+      "version": "1.1.0",
+      "timestamp": "2025-12-02T15:48:46.330951",
+      "return_code": 1,
+      "test_summary": {
+        "failed": 6,
+        "passed": 4,
+        "errors": 0
+      }
+    },
+    "v2_0": {
+      "version": "2.0.0",
+      "timestamp": "2025-12-02T15:48:52.551986",
+      "return_code": 0,
+      "elapsed_seconds": 6.2192206382751465,
+      "test_summary": {
+        "failed": 0,
+        "passed": 16,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "comparison_script": null
+  },
+  "summary": {
+    "v1_1_status": "baseline (has preprocessing bug)",
+    "v2_0_status": "fixed",
+    "key_improvements": [
+      "\u2713 Preprocessing normalization restored (fixes v1.1 bug)",
+      "\u2713 Retry logic with exponential backoff",
+      "\u2713 Request ID tracking for observability",
+      "\u2713 Circuit breaker for fault tolerance",
+      "\u2713 Structured logging in JSON format",
+      "\u2713 Outbox pattern for audit trail",
+      "\u2713 Batch prediction support",
+      "\u2713 Input validation"
+    ]
+  }
+}

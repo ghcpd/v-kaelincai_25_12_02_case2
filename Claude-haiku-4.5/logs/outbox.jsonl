@@ -1,0 +1,2 @@
+{"request_id": "4b5a03cd-5a4c-4ffc-a5c7-809ca3a1c9a8", "image_hash": "sha256:8eac8877323b363b", "prediction": 7, "confidence": 0.4688929159789932, "model_version": "1.0", "input_scale": "normalized[0,1]", "latency_ms": 108.19482803344727, "timestamp": "2025-12-02T07:40:03.238553+00:00"}
+{"request_id": "6f273c22-2314-4536-bad8-82231939c84b", "image_hash": "sha256:c67107524a42a676", "prediction": 7, "confidence": 0.4688496734871102, "model_version": "1.0", "input_scale": "normalized[0,1]", "latency_ms": 2.7010440826416016, "timestamp": "2025-12-02T07:40:03.248332+00:00"}

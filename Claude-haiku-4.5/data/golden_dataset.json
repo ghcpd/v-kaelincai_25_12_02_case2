@@ -1,0 +1,702 @@
+[
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_000",
+    "description": "Digit 3 - iteration 0",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_001",
+    "description": "Digit 3 - iteration 1",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_002",
+    "description": "Digit 3 - iteration 2",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_003",
+    "description": "Digit 3 - iteration 3",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_004",
+    "description": "Digit 3 - iteration 4",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_005",
+    "description": "Digit 3 - iteration 5",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_006",
+    "description": "Digit 3 - iteration 6",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_007",
+    "description": "Digit 3 - iteration 7",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_008",
+    "description": "Digit 3 - iteration 8",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_009",
+    "description": "Digit 3 - iteration 9",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_010",
+    "description": "Digit 3 - iteration 10",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_011",
+    "description": "Digit 3 - iteration 11",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_012",
+    "description": "Digit 3 - iteration 12",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_013",
+    "description": "Digit 3 - iteration 13",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_014",
+    "description": "Digit 3 - iteration 14",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_015",
+    "description": "Digit 3 - iteration 15",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_016",
+    "description": "Digit 3 - iteration 16",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_017",
+    "description": "Digit 3 - iteration 17",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_018",
+    "description": "Digit 3 - iteration 18",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_019",
+    "description": "Digit 3 - iteration 19",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_020",
+    "description": "Digit 3 - iteration 20",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_021",
+    "description": "Digit 3 - iteration 21",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_022",
+    "description": "Digit 3 - iteration 22",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_023",
+    "description": "Digit 3 - iteration 23",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_024",
+    "description": "Digit 3 - iteration 24",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_025",
+    "description": "Digit 3 - iteration 25",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_026",
+    "description": "Digit 3 - iteration 26",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_027",
+    "description": "Digit 3 - iteration 27",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_028",
+    "description": "Digit 3 - iteration 28",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_029",
+    "description": "Digit 3 - iteration 29",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_030",
+    "description": "Digit 3 - iteration 30",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_031",
+    "description": "Digit 3 - iteration 31",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_032",
+    "description": "Digit 3 - iteration 32",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_033",
+    "description": "Digit 3 - iteration 33",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_034",
+    "description": "Digit 3 - iteration 34",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_035",
+    "description": "Digit 3 - iteration 35",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_036",
+    "description": "Digit 3 - iteration 36",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_037",
+    "description": "Digit 3 - iteration 37",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_038",
+    "description": "Digit 3 - iteration 38",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_039",
+    "description": "Digit 3 - iteration 39",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_040",
+    "description": "Digit 3 - iteration 40",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_041",
+    "description": "Digit 3 - iteration 41",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_042",
+    "description": "Digit 3 - iteration 42",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_043",
+    "description": "Digit 3 - iteration 43",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_044",
+    "description": "Digit 3 - iteration 44",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_045",
+    "description": "Digit 3 - iteration 45",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_046",
+    "description": "Digit 3 - iteration 46",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_047",
+    "description": "Digit 3 - iteration 47",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_048",
+    "description": "Digit 3 - iteration 48",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_3.png",
+    "expected_digit": 3,
+    "test_case_id": "golden_3_049",
+    "description": "Digit 3 - iteration 49",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_000",
+    "description": "Digit 7 - iteration 0",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_001",
+    "description": "Digit 7 - iteration 1",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_002",
+    "description": "Digit 7 - iteration 2",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_003",
+    "description": "Digit 7 - iteration 3",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_004",
+    "description": "Digit 7 - iteration 4",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_005",
+    "description": "Digit 7 - iteration 5",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_006",
+    "description": "Digit 7 - iteration 6",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_007",
+    "description": "Digit 7 - iteration 7",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_008",
+    "description": "Digit 7 - iteration 8",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_009",
+    "description": "Digit 7 - iteration 9",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_010",
+    "description": "Digit 7 - iteration 10",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_011",
+    "description": "Digit 7 - iteration 11",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_012",
+    "description": "Digit 7 - iteration 12",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_013",
+    "description": "Digit 7 - iteration 13",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_014",
+    "description": "Digit 7 - iteration 14",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_015",
+    "description": "Digit 7 - iteration 15",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_016",
+    "description": "Digit 7 - iteration 16",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_017",
+    "description": "Digit 7 - iteration 17",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_018",
+    "description": "Digit 7 - iteration 18",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_019",
+    "description": "Digit 7 - iteration 19",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_020",
+    "description": "Digit 7 - iteration 20",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_021",
+    "description": "Digit 7 - iteration 21",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_022",
+    "description": "Digit 7 - iteration 22",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_023",
+    "description": "Digit 7 - iteration 23",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_024",
+    "description": "Digit 7 - iteration 24",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_025",
+    "description": "Digit 7 - iteration 25",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_026",
+    "description": "Digit 7 - iteration 26",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_027",
+    "description": "Digit 7 - iteration 27",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_028",
+    "description": "Digit 7 - iteration 28",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_029",
+    "description": "Digit 7 - iteration 29",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_030",
+    "description": "Digit 7 - iteration 30",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_031",
+    "description": "Digit 7 - iteration 31",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_032",
+    "description": "Digit 7 - iteration 32",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_033",
+    "description": "Digit 7 - iteration 33",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_034",
+    "description": "Digit 7 - iteration 34",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_035",
+    "description": "Digit 7 - iteration 35",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_036",
+    "description": "Digit 7 - iteration 36",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_037",
+    "description": "Digit 7 - iteration 37",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_038",
+    "description": "Digit 7 - iteration 38",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_039",
+    "description": "Digit 7 - iteration 39",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_040",
+    "description": "Digit 7 - iteration 40",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_041",
+    "description": "Digit 7 - iteration 41",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_042",
+    "description": "Digit 7 - iteration 42",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_043",
+    "description": "Digit 7 - iteration 43",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_044",
+    "description": "Digit 7 - iteration 44",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_045",
+    "description": "Digit 7 - iteration 45",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_046",
+    "description": "Digit 7 - iteration 46",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_047",
+    "description": "Digit 7 - iteration 47",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_048",
+    "description": "Digit 7 - iteration 48",
+    "is_regression_test": true
+  },
+  {
+    "image_path": "C:\\workspace\\issue_project\\data\\test_digit_7.png",
+    "expected_digit": 7,
+    "test_case_id": "golden_7_049",
+    "description": "Digit 7 - iteration 49",
+    "is_regression_test": true
+  }
+]
