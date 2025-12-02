@@ -1,0 +1,72 @@
+[
+  {
+    "name": "happy_path",
+    "slots": {"slot-1": "prov-1"},
+    "request": {
+      "request_id": "req-1",
+      "idempotency_key": "idem-1",
+      "customer_id": "cust-1",
+      "provider_id": "prov-1",
+      "slot_id": "slot-1",
+      "metadata": {"channel": "web"}
+    },
+    "expected_state": "NOTIFIED",
+    "expected_events": ["appointment_confirmed", "notification_sent"]
+  },
+  {
+    "name": "idempotent_repeat",
+    "slots": {"slot-2": "prov-2"},
+    "idempotent_repeat": true,
+    "request": {
+      "request_id": "req-2",
+      "idempotency_key": "idem-2",
+      "customer_id": "cust-2",
+      "provider_id": "prov-2",
+      "slot_id": "slot-2"
+    },
+    "expected_state": "NOTIFIED",
+    "expected_events": ["appointment_confirmed", "notification_sent"]
+  },
+  {
+    "name": "availability_failure_and_circuit_breaker",
+    "slots": {"slot-3": "prov-3"},
+    "availability_fail_once": true,
+    "request": {
+      "request_id": "req-3",
+      "idempotency_key": "idem-3",
+      "customer_id": "cust-3",
+      "provider_id": "prov-3",
+      "slot_id": "slot-3"
+    },
+    "expected_state": "NOTIFIED",
+    "expected_events": ["appointment_confirmed", "notification_sent"]
+  },
+  {
+    "name": "notification_retry_then_success",
+    "slots": {"slot-4": "prov-4"},
+    "notification_fail_times": 2,
+    "request": {
+      "request_id": "req-4",
+      "idempotency_key": "idem-4",
+      "customer_id": "cust-4",
+      "provider_id": "prov-4",
+      "slot_id": "slot-4"
+    },
+    "expected_state": "NOTIFIED",
+    "expected_events": ["appointment_confirmed", "notification_sent"]
+  },
+  {
+    "name": "notification_failure_compensation",
+    "slots": {"slot-5": "prov-5"},
+    "notification_fail_times": 3,
+    "request": {
+      "request_id": "req-5",
+      "idempotency_key": "idem-5",
+      "customer_id": "cust-5",
+      "provider_id": "prov-5",
+      "slot_id": "slot-5"
+    },
+    "expected_state": "COMPENSATED",
+    "expected_events": ["appointment_confirmed", "notification_failed"]
+  }
+]

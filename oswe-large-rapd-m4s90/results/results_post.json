@@ -1,0 +1,6 @@
+{
+  "success_count": 4,
+  "failure_count": 1,
+  "retries": 6,
+  "idempotent_hits": 1
+}
