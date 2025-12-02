@@ -1,0 +1,98 @@
+{
+  "version": "2.0.0",
+  "generated_at": "2025-12-02",
+  "total_cases": 13,
+  "test_cases": [
+    {
+      "id": "standard_digit_0",
+      "filename": "test_digit_0.png",
+      "expected_digit": 0,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 0"
+    },
+    {
+      "id": "standard_digit_1",
+      "filename": "test_digit_1.png",
+      "expected_digit": 1,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 1"
+    },
+    {
+      "id": "standard_digit_2",
+      "filename": "test_digit_2.png",
+      "expected_digit": 2,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 2"
+    },
+    {
+      "id": "standard_digit_3",
+      "filename": "test_digit_3.png",
+      "expected_digit": 3,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 3"
+    },
+    {
+      "id": "standard_digit_4",
+      "filename": "test_digit_4.png",
+      "expected_digit": 4,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 4"
+    },
+    {
+      "id": "standard_digit_5",
+      "filename": "test_digit_5.png",
+      "expected_digit": 5,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 5"
+    },
+    {
+      "id": "standard_digit_6",
+      "filename": "test_digit_6.png",
+      "expected_digit": 6,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 6"
+    },
+    {
+      "id": "standard_digit_7",
+      "filename": "test_digit_7.png",
+      "expected_digit": 7,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 7"
+    },
+    {
+      "id": "standard_digit_8",
+      "filename": "test_digit_8.png",
+      "expected_digit": 8,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 8"
+    },
+    {
+      "id": "standard_digit_9",
+      "filename": "test_digit_9.png",
+      "expected_digit": 9,
+      "expected_confidence_min": 0.5,
+      "description": "Standard drawing of digit 9"
+    },
+    {
+      "id": "edge_all_black",
+      "filename": "test_all_black.png",
+      "expected_digit": null,
+      "expected_confidence_min": 0.0,
+      "description": "All black pixels (edge case)"
+    },
+    {
+      "id": "edge_all_white",
+      "filename": "test_all_white.png",
+      "expected_digit": null,
+      "expected_confidence_min": 0.0,
+      "description": "All white pixels (edge case)"
+    },
+    {
+      "id": "noisy_digit_7",
+      "filename": "test_digit_7_noisy.png",
+      "expected_digit": 7,
+      "expected_confidence_min": 0.3,
+      "description": "Digit 7 with added noise"
+    }
+  ]
+}
